@@ -11,7 +11,7 @@ This project utilizes a self-collected clinical dataset (**DuViewGait**) compris
 
 *(Note: raw participant videos and survey records are kept private. An sample feature schema is provided in `/sample_data` to demonstrate the extracted feature structure.)*
 
-![TUG Setup](assets/tug_setup.png)
+![TUG Setup](assets/TUG_test.png)
 
 ---
 
@@ -29,7 +29,7 @@ I architected and implemented the end-to-end pipeline from raw video preprocessi
 3. **Leakage-Free Validation & Confidence-Aware Late Fusion:** Enforced strict **80/20 stratified subject-level 5-fold cross-validation**. Combined Out-of-Fold (OOF) branch probabilities using **7 late-fusion strategies** (including domain-specific **NF-Pull / Low-Pull Heuristics**, **$\text{AUC}^2$-weighted averaging**, and **Logistic Regression meta-learners**).
 
 **Architecture of TriModalGait**
-![TriModalGait Architecture](assets/architecture.png)
+![TriModalGait Architecture](assets/framework.png)
 
 ---
 
@@ -51,11 +51,11 @@ TriModalGait was benchmarked against a sequential **LSTM** baseline and three st
 | CTR-GCN | 72.4% | 70.5% | 68.6% | **71.4%** |
 | **TriModalGait (Ours)** | **81.0%** | **79.0%** | **74.3%** | 70.5% |
 
-![Benchmark Tables & Confusion Matrices](assets/confusion_matrices.png)
+![Benchmark Tables & Confusion Matrices](assets/Fall risk benchmarking.png) (assets/Frailty benchmarking.png)
 
 ### Topological & SHAP Feature Importance Insights
 * **Frontal vs. Sagittal Viewpoint:** The **front view** achieved the highest accuracy across both tasks (**81.0%** frailty, **74.3%** fall risk) because frontal-plane lateral stability markers (**trunk sway**, **pelvic obliquity**, **knee separation**, and **arm swing symmetry**) are invisible from the side view.
 * **Topological Loop Stability ($H_1$):** In 3D phase space, robust individuals form compact, repeatable cyclic loops with a single dominant $H_1$ point far from the persistence diagram diagonal, whereas non-robust/elevated-risk individuals show diffuse trajectories and fragmented loops due to stride-to-stride instability.
 
-![Phase Space & Persistence Diagram](assets/phase_space_tda.png)
-![SHAP Feature Importance](assets/shap_analysis.png)
+![Phase Space & Persistence Diagram](assets/TDA Phase space.png)
+![SHAP Feature Importance](assets/Fall risk SHAP.png) (assets/Frailty SHAP.png)
