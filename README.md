@@ -51,7 +51,8 @@ TriModalGait was benchmarked against a sequential **LSTM** baseline and three st
 | CTR-GCN | 72.4% | 70.5% | 68.6% | **71.4%** |
 | **TriModalGait (Ours)** | **81.0%** | **79.0%** | **74.3%** | 70.5% |
 
-![Benchmark Tables & Confusion Matrices](assets/Fall risk benchmarking.png) (assets/Frailty benchmarking.png)
+![Fall risk benchmarking](assets/Fall risk benchmarking.png)
+![Frailty benchmarking](assets/Frailty benchmarking.png)
 
 ### Topological & SHAP Feature Importance Insights
 * **Frontal vs. Sagittal Viewpoint:** The **front view** achieved the highest accuracy across both tasks (**81.0%** frailty, **74.3%** fall risk) because frontal-plane lateral stability markers (**trunk sway**, **pelvic obliquity**, **knee separation**, and **arm swing symmetry**) are invisible from the side view.
