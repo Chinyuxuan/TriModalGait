@@ -51,12 +51,13 @@ TriModalGait was benchmarked against a sequential **LSTM** baseline and three st
 | CTR-GCN | 72.4% | 70.5% | 68.6% | **71.4%** |
 | **TriModalGait (Ours)** | **81.0%** | **79.0%** | **74.3%** | 70.5% |
 
-![Fall risk benchmarking](assets/Fall risk benchmarking.png)
-![Frailty benchmarking](assets/Frailty benchmarking.png)
+![Fall risk benchmarking](assets/Fall%20risk%20benchmarking.png)
+![Frailty benchmarking](assets/Frailty%20benchmarking.png)
 
 ### Topological & SHAP Feature Importance Insights
 * **Frontal vs. Sagittal Viewpoint:** The **front view** achieved the highest accuracy across both tasks (**81.0%** frailty, **74.3%** fall risk) because frontal-plane lateral stability markers (**trunk sway**, **pelvic obliquity**, **knee separation**, and **arm swing symmetry**) are invisible from the side view.
 * **Topological Loop Stability ($H_1$):** In 3D phase space, robust individuals form compact, repeatable cyclic loops with a single dominant $H_1$ point far from the persistence diagram diagonal, whereas non-robust/elevated-risk individuals show diffuse trajectories and fragmented loops due to stride-to-stride instability.
 
-![Phase Space & Persistence Diagram](assets/TDA Phase space.png)
-![SHAP Feature Importance](assets/Fall risk SHAP.png) (assets/Frailty SHAP.png)
+![Phase Space & Persistence Diagram](assets/TDA%20Phase%20space.png)
+![Fall Risk SHAP Feature Importance](assets/Fall%20risk%20SHAP.png)
+![Frailty SHAP Feature Importance](assets/Frailty%20SHAP.png)
